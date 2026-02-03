@@ -1,0 +1,14 @@
+pages\WindowsPage.class
+pages\DatePickerPage.class
+tests\TextBoxTest.class
+tests\WindowsTest.class
+pages\AlertsPage.class
+pages\TextBoxPage.class
+base\BasePage.class
+base\BaseTest.class
+tests\UploadDownloadTest.class
+pages\ButtonsPage.class
+pages\UploadDownloadPage.class
+tests\ButtonsTest.class
+tests\AlertsTest.class
+tests\DatePickerTest.class

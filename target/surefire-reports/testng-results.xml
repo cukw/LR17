@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T17:51:10 MSK" name="Surefire suite" finished-at="2026-02-03T17:51:30 MSK" duration-ms="20878">
+    <groups>
+    </groups>
+    <test started-at="2026-02-03T17:51:10 MSK" name="Surefire test" finished-at="2026-02-03T17:51:30 MSK" duration-ms="20878">
+      <class name="tests.ButtonsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:15 MSK" name="setUp" finished-at="2026-02-03T17:51:15 MSK" duration-ms="605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDoubleClick()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:15 MSK" name="testDoubleClick" finished-at="2026-02-03T17:51:16 MSK" duration-ms="932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDoubleClick -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:16 MSK" name="tearDown" finished-at="2026-02-03T17:51:16 MSK" duration-ms="70" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:16 MSK" name="setUp" finished-at="2026-02-03T17:51:17 MSK" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDynamicClick()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:17 MSK" name="testDynamicClick" finished-at="2026-02-03T17:51:18 MSK" duration-ms="802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDynamicClick -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:18 MSK" name="tearDown" finished-at="2026-02-03T17:51:18 MSK" duration-ms="70" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:18 MSK" name="setUp" finished-at="2026-02-03T17:51:18 MSK" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRightClick()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:18 MSK" name="testRightClick" finished-at="2026-02-03T17:51:19 MSK" duration-ms="888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRightClick -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ButtonsTest@482cd91f]" started-at="2026-02-03T17:51:19 MSK" name="tearDown" finished-at="2026-02-03T17:51:19 MSK" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ButtonsTest -->
+      <class name="tests.TextBoxTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@7d68ef40]" started-at="2026-02-03T17:51:23 MSK" name="setUp" finished-at="2026-02-03T17:51:23 MSK" duration-ms="628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidEmailHighlight()[pri:0, instance:tests.TextBoxTest@7d68ef40]" started-at="2026-02-03T17:51:23 MSK" name="testInvalidEmailHighlight" finished-at="2026-02-03T17:51:24 MSK" duration-ms="1141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailHighlight -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TextBoxTest@7d68ef40]" started-at="2026-02-03T17:51:24 MSK" name="tearDown" finished-at="2026-02-03T17:51:25 MSK" duration-ms="67" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@7d68ef40]" started-at="2026-02-03T17:51:25 MSK" name="setUp" finished-at="2026-02-03T17:51:25 MSK" duration-ms="610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSubmitValidData()[pri:0, instance:tests.TextBoxTest@7d68ef40]" started-at="2026-02-03T17:51:25 MSK" name="testSubmitValidData" finished-at="2026-02-03T17:51:26 MSK" duration-ms="1183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSubmitValidData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TextBoxTest@7d68ef40]" started-at="2026-02-03T17:51:26 MSK" name="tearDown" finished-at="2026-02-03T17:51:26 MSK" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TextBoxTest -->
+      <class name="tests.AlertsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:10 MSK" name="setUp" finished-at="2026-02-03T17:51:11 MSK" duration-ms="1191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testConfirmAlertAccept()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:11 MSK" name="testConfirmAlertAccept" finished-at="2026-02-03T17:51:12 MSK" duration-ms="886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmAlertAccept -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:12 MSK" name="tearDown" finished-at="2026-02-03T17:51:12 MSK" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:12 MSK" name="setUp" finished-at="2026-02-03T17:51:12 MSK" duration-ms="626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPromptAlert()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:12 MSK" name="testPromptAlert" finished-at="2026-02-03T17:51:13 MSK" duration-ms="840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPromptAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:13 MSK" name="tearDown" finished-at="2026-02-03T17:51:13 MSK" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:13 MSK" name="setUp" finished-at="2026-02-03T17:51:14 MSK" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSimpleAlert()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:14 MSK" name="testSimpleAlert" finished-at="2026-02-03T17:51:15 MSK" duration-ms="764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSimpleAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AlertsTest@4d826d77]" started-at="2026-02-03T17:51:15 MSK" name="tearDown" finished-at="2026-02-03T17:51:15 MSK" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AlertsTest -->
+      <class name="tests.WindowsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.WindowsTest@75c072cb]" started-at="2026-02-03T17:51:28 MSK" name="setUp" finished-at="2026-02-03T17:51:28 MSK" duration-ms="591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testNewTab()[pri:0, instance:tests.WindowsTest@75c072cb]" started-at="2026-02-03T17:51:28 MSK" name="testNewTab" finished-at="2026-02-03T17:51:30 MSK" duration-ms="1898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNewTab -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.WindowsTest@75c072cb]" started-at="2026-02-03T17:51:30 MSK" name="tearDown" finished-at="2026-02-03T17:51:30 MSK" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.WindowsTest -->
+      <class name="tests.UploadDownloadTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.UploadDownloadTest@5b0abc94]" started-at="2026-02-03T17:51:26 MSK" name="setUp" finished-at="2026-02-03T17:51:27 MSK" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFileUpload()[pri:0, instance:tests.UploadDownloadTest@5b0abc94]" started-at="2026-02-03T17:51:27 MSK" name="testFileUpload" finished-at="2026-02-03T17:51:28 MSK" duration-ms="726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFileUpload -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.UploadDownloadTest@5b0abc94]" started-at="2026-02-03T17:51:28 MSK" name="tearDown" finished-at="2026-02-03T17:51:28 MSK" duration-ms="70" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.UploadDownloadTest -->
+      <class name="tests.DatePickerTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DatePickerTest@123f1134]" started-at="2026-02-03T17:51:19 MSK" name="setUp" finished-at="2026-02-03T17:51:20 MSK" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDateSelection()[pri:0, instance:tests.DatePickerTest@123f1134]" started-at="2026-02-03T17:51:20 MSK" name="testDateSelection" finished-at="2026-02-03T17:51:21 MSK" duration-ms="1010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDateSelection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DatePickerTest@123f1134]" started-at="2026-02-03T17:51:21 MSK" name="tearDown" finished-at="2026-02-03T17:51:21 MSK" duration-ms="72" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DatePickerTest@123f1134]" started-at="2026-02-03T17:51:21 MSK" name="setUp" finished-at="2026-02-03T17:51:22 MSK" duration-ms="599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDateTimeSelection()[pri:0, instance:tests.DatePickerTest@123f1134]" started-at="2026-02-03T17:51:22 MSK" name="testDateTimeSelection" finished-at="2026-02-03T17:51:23 MSK" duration-ms="962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDateTimeSelection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DatePickerTest@123f1134]" started-at="2026-02-03T17:51:23 MSK" name="tearDown" finished-at="2026-02-03T17:51:23 MSK" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DatePickerTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
